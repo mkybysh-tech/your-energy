@@ -1,0 +1,118 @@
+<section class="exercises" id="exercises-section">
+  <div class="container">
+    <div class="exercises__header">
+      <h2 class="exercises__title" id="exercises-title">
+        Exercises<span class="exercises__slash" id="exercises-breadcrumb" hidden> / <span id="exercises-category"></span></span>
+      </h2>
+
+      <div class="exercises__controls">
+        <form class="search-form" id="search-form">
+          <input
+            type="text"
+            class="search-form__input"
+            id="search-input"
+            name="keyword"
+            placeholder="Search"
+            autocomplete="off"
+            aria-label="Search exercises"
+          />
+          <button
+            type="button"
+            class="search-form__clear"
+            id="search-clear"
+            aria-label="Clear search"
+            hidden
+          >
+            <svg width="16" height="16"><use href="./img/icons.svg#icon-close"></use></svg>
+          </button>
+          <button type="submit" class="search-form__submit" aria-label="Submit search">
+            <svg width="18" height="18"><use href="./img/icons.svg#icon-search"></use></svg>
+          </button>
+        </form>
+
+        <div class="filters" role="tablist" aria-label="Exercise filters">
+          <button
+            type="button"
+            class="filters__btn is-active"
+            role="tab"
+            aria-selected="true"
+            data-filter="Muscles"
+          >
+            Muscles
+          </button>
+          <button
+            type="button"
+            class="filters__btn"
+            role="tab"
+            aria-selected="false"
+            data-filter="Body parts"
+          >
+            Body parts
+          </button>
+          <button
+            type="button"
+            class="filters__btn"
+            role="tab"
+            aria-selected="false"
+            data-filter="Equipment"
+          >
+            Equipment
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="exercises__layout">
+      <aside class="sidebar">
+        <div class="quote-card">
+          <div class="quote-card__icon">
+            <svg width="20" height="20"><use href="./img/icons.svg#icon-runner"></use></svg>
+          </div>
+          <div class="quote-card__body">
+            <div class="quote-card__top">
+              <h3 class="quote-card__title">Quote of the day</h3>
+              <svg class="quote-card__mark" width="24" height="24" aria-hidden="true">
+                <use href="./img/icons.svg#icon-quote"></use>
+              </svg>
+            </div>
+            <p class="quote-card__text" id="quote-text">Loading daily motivation...</p>
+            <p class="quote-card__author" id="quote-author"></p>
+          </div>
+        </div>
+
+        <div class="sidebar__photo" role="img" aria-label="Two women resting with water bottles after a workout"></div>
+
+        <div class="info-card">
+          <div class="info-card__icon">
+            <svg width="20" height="20"><use href="./img/icons.svg#icon-dumbbell"></use></svg>
+          </div>
+          <div>
+            <p class="info-card__value">110 min</p>
+            <p class="info-card__caption">Daily norm of sports</p>
+            <p class="info-card__desc">
+              The World Health Organization recommends at least 150 minutes of
+              moderate-intensity physical activity per week for adults to keep
+              energy high and improve overall health.
+            </p>
+          </div>
+        </div>
+      </aside>
+
+      <div class="catalog">
+        <div class="catalog__loader" id="catalog-loader" hidden>
+          <span class="spinner" aria-hidden="true"></span>
+          <span>Loading...</span>
+        </div>
+
+        <ul class="categories-grid" id="categories-list"></ul>
+        <ul class="exercises-grid" id="exercises-list" hidden></ul>
+
+        <p class="catalog__empty" id="catalog-empty" hidden>
+          Nothing matched your request. Try another keyword or choose a different category.
+        </p>
+
+        <nav class="pagination" id="pagination" aria-label="Pagination"></nav>
+      </div>
+    </div>
+  </div>
+</section>

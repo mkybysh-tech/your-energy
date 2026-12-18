@@ -1,0 +1,48 @@
+<section class="favorites">
+  <div class="container">
+    <h1 class="favorites__title">Favorites</h1>
+
+    <div class="favorites__layout">
+      <aside class="sidebar">
+        <div class="quote-card">
+          <div class="quote-card__icon">
+            <svg width="20" height="20"><use href="./img/icons.svg#icon-runner"></use></svg>
+          </div>
+          <div class="quote-card__body">
+            <div class="quote-card__top">
+              <h2 class="quote-card__title">Quote of the day</h2>
+              <svg class="quote-card__mark" width="24" height="24" aria-hidden="true">
+                <use href="./img/icons.svg#icon-quote"></use>
+              </svg>
+            </div>
+            <p class="quote-card__text" id="quote-text">Loading daily motivation...</p>
+            <p class="quote-card__author" id="quote-author"></p>
+          </div>
+        </div>
+
+        <div class="favorites__mini-grid">
+          <div class="info-card info-card--compact">
+            <div class="info-card__icon info-card__icon--dark">
+              <svg width="20" height="20"><use href="./img/icons.svg#icon-dumbbell"></use></svg>
+            </div>
+            <div>
+              <p class="info-card__value">110 min</p>
+              <p class="info-card__caption">Daily norm of sports</p>
+            </div>
+          </div>
+
+          <div class="sidebar__photo sidebar__photo--compact" aria-hidden="true"></div>
+        </div>
+      </aside>
+
+      <div class="favorites__content">
+        <ul class="exercises-grid" id="favorites-list"></ul>
+        <p class="favorites__empty" id="favorites-empty" hidden>
+          It appears that you haven't added any exercises to your favorites yet.
+          To get started, you can add exercises that you like to your favorites
+          for easier access in the future.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

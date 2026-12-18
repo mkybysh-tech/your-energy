@@ -1,0 +1,152 @@
+.header {
+  padding: 20px 0;
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.logo--light {
+  color: var(--light);
+}
+
+.nav {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  background: var(--ink);
+  border-radius: var(--radius-pill);
+  padding: 6px 12px;
+}
+
+.nav__link {
+  padding: 6px 16px;
+  border-radius: var(--radius-pill);
+  color: var(--light);
+  font-size: 15px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.nav__link.is-active {
+  background: var(--light);
+  color: var(--ink);
+}
+
+.socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.socials--header {
+  display: none;
+}
+
+.socials__link {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid rgba(36, 36, 36, 0.12);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.socials__link:hover {
+  background: var(--ink);
+  color: var(--light);
+  border-color: var(--ink);
+}
+
+.socials--light .socials__link,
+.socials--dark .socials__link {
+  color: var(--light);
+  border-color: rgba(244, 244, 244, 0.2);
+}
+
+.socials--light .socials__link:hover,
+.socials--dark .socials__link:hover {
+  background: var(--light);
+  color: var(--ink);
+}
+
+.burger-btn {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.mobile-menu__panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: min(300px, 85vw);
+  height: 100%;
+  background: var(--ink);
+  color: var(--light);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mobile-menu__close {
+  align-self: flex-end;
+  color: var(--light);
+}
+
+.mobile-menu__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: center;
+}
+
+.mobile-menu__link {
+  font-size: 18px;
+  color: var(--light);
+  opacity: 0.75;
+}
+
+.mobile-menu__link.is-active {
+  opacity: 1;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .header {
+    padding: 24px 0 32px;
+  }
+
+  .nav,
+  .socials--header {
+    display: flex;
+  }
+
+  .burger-btn {
+    display: none;
+  }
+}
